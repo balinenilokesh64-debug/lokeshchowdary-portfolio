@@ -1,388 +1,284 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="google-adsense-account" content="ca-pub-2017145310049671">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2017145310049671"
-     crossorigin="anonymous"></script>
-<title>Lokesh Balineni — Video Editor & Graphic Designer</title>
-<meta name="description" content="Retention-focused video editor specializing in YouTube, Reels, and Political Campaign videos. 5+ years experience.">
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090a0d">
+  <meta name="description" content="Lokesh Balineni — Video Editor & Graphic Designer. YouTube, Reels, political campaign videos, motion graphics and visual design.">
+  <meta property="og:title" content="Lokesh Balineni — Video Editor & Graphic Designer">
+  <meta property="og:description" content="Crafting stories, frame by frame. Explore selected video edits and visual design work.">
+  <meta property="og:type" content="website">
+  <title>Lokesh Balineni — Video Editor & Graphic Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
-<body class="loading">
+<body>
+  <div class="page-noise" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
-<!-- Cursor -->
-<div class="cursor-ring"></div>
-<div class="cursor-dot"></div>
-
-<!-- Floating BG Logos -->
-<div class="bg-logos" aria-hidden="true">
-  <img src="images/logos/premiere.png" alt="">
-  <img src="images/logos/aftereffects.png" alt="">
-  <img src="images/logos/photoshop.png" alt="">
-  <img src="images/logos/fcpx.png" alt="">
-</div>
-
-<!-- Loader -->
-<div id="loader" role="status" aria-label="Loading">
-  <div class="loader-logo">Lokesh Balineni</div>
-  <div class="loader-track"><div class="loader-fill"></div></div>
-  <div class="loader-pct" id="loaderPct">Loading...</div>
-</div>
-
-<!-- HEADER -->
-<header class="header" id="header">
-  <div class="nav">
-    <a href="#" class="logo" aria-label="Lokesh Balineni home">
-      <div class="logo-icon">L</div>
-      Lokesh Balineni
-    </a>
-    <nav class="nav-links" aria-label="Site navigation">
-      <a href="#about">About</a>
-      <a href="#works">Works</a>
-      <a href="#services">Services</a>
-      <a href="#contact" class="nav-hire">Hire Me ✦</a>
-    </nav>
-  </div>
-</header>
-
-<!-- ===================== HERO ===================== -->
-<section class="hero" aria-label="Hero">
-  <div class="yt-bg" aria-hidden="true">
-    <iframe
-      src="https://www.youtube.com/embed/bijrQfsbA1U?autoplay=1&mute=1&controls=0&loop=1&playlist=bijrQfsbA1U&playsinline=1&modestbranding=1"
-      frameborder="0"
-      allow="autoplay; fullscreen">
-    </iframe>
-  </div>
-  <div class="hero-overlay" aria-hidden="true"></div>
-
-  <div class="hero-content">
-    <div class="hero-label">
-      <span class="label-pulse" aria-hidden="true"></span>
-      Available for Projects
+  <header class="site-header" id="header">
+    <div class="nav-shell">
+      <a class="brand" href="#home" aria-label="Lokesh Balineni home">
+        <span class="brand-mark">L<span>.</span></span>
+        <span class="brand-name">LOKESH BALINENI<small>VIDEO EDITOR / DESIGNER</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primaryNav">
+        <span></span><span></span>
+      </button>
+      <nav class="primary-nav" id="primaryNav" aria-label="Main navigation">
+        <a href="#about">About</a><a href="#services">Services</a><a href="#works">Selected Work</a>
+        <a class="nav-contact" href="#contact">Let's Talk <span>↗</span></a>
+      </nav>
     </div>
-    <h1 class="hero-title">
-      HI, I'M
-      <span class="line2">LOKESH</span>
-      <span class="line3">Video Editor & Graphic Designer</span>
-    </h1>
-    <div class="hero-ctas">
-      <a href="#works" class="btn-gold">View My Works ↓</a>
-      <a href="#contact" class="btn-ghost">Let's Talk</a>
-    </div>
-  </div>
+  </header>
 
-  <!-- Cinematic scrubber -->
-  <div class="hero-scrubber" aria-hidden="true">
-    <div class="scrubber-labels">
-      <span>00:00:00:00</span>
-      <span>● REC</span>
-      <span>00:05:30:00</span>
-    </div>
-    <div class="scrubber-track">
-      <div class="scrubber-fill">
-        <div class="scrubber-head"></div>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-media" aria-hidden="true">
+        <iframe src="https://www.youtube-nocookie.com/embed/bijrQfsbA1U?autoplay=1&mute=1&controls=0&loop=1&playlist=bijrQfsbA1U&playsinline=1&modestbranding=1" title="Showreel background" allow="autoplay; fullscreen" loading="eager"></iframe>
       </div>
-    </div>
-  </div>
-</section>
-
-<!-- TICKER -->
-<div class="ticker-wrap" aria-hidden="true">
-  <div class="ticker" id="ticker">
-    <span class="ticker-item"><span class="ticker-dot"></span> YouTube Long-form</span>
-    <span class="ticker-item"><span class="ticker-dot"></span> Reels &amp; Shorts</span>
-    <span class="ticker-item"><span class="ticker-dot"></span> Political Campaign Videos</span>
-    <span class="ticker-item"><span class="ticker-dot"></span> Premiere Pro</span>
-    <span class="ticker-item"><span class="ticker-dot"></span> After Effects</span>
-    <span class="ticker-item"><span class="ticker-dot"></span> Photoshop</span>
-    <span class="ticker-item"><span class="ticker-dot"></span> Final Cut Pro X</span>
-    <span class="ticker-item"><span class="ticker-dot"></span> Thumbnail Design</span>
-    <span class="ticker-item"><span class="ticker-dot"></span> Color Grading</span>
-    <span class="ticker-item"><span class="ticker-dot"></span> Motion Graphics</span>
-    <!-- duplicate for seamless scroll -->
-    <span class="ticker-item"><span class="ticker-dot"></span> YouTube Long-form</span>
-    <span class="ticker-item"><span class="ticker-dot"></span> Reels &amp; Shorts</span>
-    <span class="ticker-item"><span class="ticker-dot"></span> Political Campaign Videos</span>
-    <span class="ticker-item"><span class="ticker-dot"></span> Premiere Pro</span>
-    <span class="ticker-item"><span class="ticker-dot"></span> After Effects</span>
-    <span class="ticker-item"><span class="ticker-dot"></span> Photoshop</span>
-    <span class="ticker-item"><span class="ticker-dot"></span> Final Cut Pro X</span>
-    <span class="ticker-item"><span class="ticker-dot"></span> Thumbnail Design</span>
-    <span class="ticker-item"><span class="ticker-dot"></span> Color Grading</span>
-    <span class="ticker-item"><span class="ticker-dot"></span> Motion Graphics</span>
-  </div>
-</div>
-
-<!-- ===================== ABOUT ===================== -->
-<section id="about" class="section about-section">
-  <div class="section-inner">
-    <p class="label-tag reveal">About Me</p>
-    <h2 class="section-h reveal">Crafting Stories<br>Frame by Frame</h2>
-
-    <div class="bento">
-
-      <!-- Bio -->
-      <div class="bento-card bento-bio reveal">
-        <h3>Bio</h3>
-        <p class="bio-text">
-          I'm <strong>Lokesh Balineni</strong> — a Video Editor and Graphic Designer with
-          <strong>5+ years</strong> of hands-on experience turning raw footage into
-          high-retention content. I specialize in <strong>YouTube long-form edits</strong>,
-          viral <strong>Reels &amp; Shorts</strong>, <strong>political campaign videos</strong>,
-          and scroll-stopping social media content. Every cut, color grade, and graphic
-          I deliver is built to keep viewers watching — and clients coming back.
-        </p>
-      </div>
-
-      <!-- Stats -->
-      <div class="bento-card bento-stat1 reveal">
-        <h3>By the Numbers</h3>
-        <div class="stat-grid">
-          <div class="stat-item">
-            <div class="stat-num">5+</div>
-            <div class="stat-lbl">Years Experience</div>
-          </div>
-          <div class="stat-item">
-            <div class="stat-num">200+</div>
-            <div class="stat-lbl">Videos Edited</div>
-          </div>
-          <div class="stat-item">
-            <div class="stat-num">50+</div>
-            <div class="stat-lbl">Happy Clients</div>
-          </div>
-          <div class="stat-item">
-            <div class="stat-num">10M+</div>
-            <div class="stat-lbl">Total Views</div>
-          </div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <div class="eyebrow"><span class="status-pulse"></span> AVAILABLE FOR PROJECTS</div>
+        <p class="hero-intro">Independent Video Editor &amp; Graphic Designer</p>
+        <h1>Stories made<br><em>to move.</em></h1>
+        <p class="hero-copy">I turn raw footage into cinematic experiences, sharp social content and visuals that stay with your audience.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#works">Explore my work <span>↘</span></a>
+          <a class="button button-text" href="#contact">Start a project <span>↗</span></a>
         </div>
       </div>
+      <div class="hero-bottom"><span>BASED IN INDIA</span><span class="hero-line"></span><span>SCROLL TO EXPLORE ↓</span></div>
+      <div class="hero-index">01 / 05</div>
+    </section>
 
-      <!-- Tools -->
-      <div class="bento-card bento-tools reveal">
-        <h3>Tools I Use</h3>
-        <div class="tool-pills">
-          <span class="tool-pill">Premiere Pro</span>
-          <span class="tool-pill">After Effects</span>
-          <span class="tool-pill">Photoshop</span>
-          <span class="tool-pill">Final Cut Pro</span>
-          <span class="tool-pill">DaVinci Resolve</span>
-          <span class="tool-pill">Illustrator</span>
-        </div>
-      </div>
-
-      <!-- Fact -->
-      <div class="bento-card bento-fact reveal">
-        <h3>Speciality</h3>
-        <div class="fact-big">📺</div>
-        <p style="font-size:15px;color:var(--muted);line-height:1.6;font-weight:300;">
-          Political campaign videos &amp; YouTube retention edits — my strongest suits.
-        </p>
-      </div>
-
-      <!-- Availability -->
-      <div class="bento-card bento-avail reveal">
-        <h3>Status</h3>
-        <div class="avail-indicator">
-          <div class="avail-dot"></div>
-          <span class="avail-text">Available</span>
-        </div>
-        <p class="avail-sub">Open for freelance projects &amp; long-term collaborations. Fast turnaround guaranteed.</p>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<hr class="divider">
-
-<!-- ===================== SERVICES ===================== -->
-<section id="services" class="section services-section">
-  <div class="section-inner">
-    <p class="label-tag reveal">What I Offer</p>
-    <h2 class="section-h reveal">Services</h2>
-    <p class="section-sub reveal">Everything you need to make your content stand out — from raw cuts to final delivery.</p>
-
-    <div class="services-row">
-      <div class="srv-card reveal">
-        <span class="srv-icon">🎬</span>
-        <div class="srv-name">YouTube Long-form</div>
-      </div>
-      <div class="srv-card reveal">
-        <span class="srv-icon">📱</span>
-        <div class="srv-name">Shorts & Reels</div>
-      </div>
-      <div class="srv-card reveal">
-        <span class="srv-icon">🗳️</span>
-        <div class="srv-name">Political Edits</div>
-      </div>
-      <div class="srv-card reveal">
-        <span class="srv-icon">💡</span>
-        <div class="srv-name">Explainer Videos</div>
-      </div>
-      <div class="srv-card reveal">
-        <span class="srv-icon">🖼️</span>
-        <div class="srv-name">Thumbnails</div>
-      </div>
-      <div class="srv-card reveal">
-        <span class="srv-icon">🎨</span>
-        <div class="srv-name">Poster Design</div>
-      </div>
-      <div class="srv-card reveal">
-        <span class="srv-icon">🎞️</span>
-        <div class="srv-name">Color Grading</div>
-      </div>
-      <div class="srv-card reveal">
-        <span class="srv-icon">✨</span>
-        <div class="srv-name">Motion Graphics</div>
+    <div class="marquee" aria-label="Areas of expertise">
+      <div class="marquee-track">
+        <span>YOUTUBE FILMS <b>✳</b> REELS &amp; SHORTS <b>✳</b> CAMPAIGN FILMS <b>✳</b> MOTION DESIGN <b>✳</b> COLOR GRADING <b>✳</b> VISUAL STORYTELLING <b>✳</b></span>
+        <span aria-hidden="true">YOUTUBE FILMS <b>✳</b> REELS &amp; SHORTS <b>✳</b> CAMPAIGN FILMS <b>✳</b> MOTION DESIGN <b>✳</b> COLOR GRADING <b>✳</b> VISUAL STORYTELLING <b>✳</b></span>
       </div>
     </div>
-  </div>
-</section>
 
-<hr class="divider">
-
-<!-- ===================== WORKS ===================== -->
-<section id="works" class="section works-section">
-  <div class="section-inner">
-    <p class="label-tag reveal">Portfolio</p>
-    <h2 class="section-h reveal">My Works</h2>
-    <p class="section-sub reveal">Real projects. Real results. Every edit made to maximize retention and impact.</p>
-
-    <!-- YouTube -->
-    <p class="works-cat-title reveal">YouTube Works</p>
-    <div class="vid-grid">
-      <div class="vid-card reveal"><iframe src="https://www.youtube.com/embed/ub9uCfzpmis" allowfullscreen loading="lazy" title="YouTube Work 1"></iframe></div>
-      <div class="vid-card reveal"><iframe src="https://www.youtube.com/embed/5Gs5ftzyfPo" allowfullscreen loading="lazy" title="YouTube Work 2"></iframe></div>
-      <div class="vid-card reveal"><iframe src="https://www.youtube.com/embed/LJbTXe42dTM" allowfullscreen loading="lazy" title="YouTube Work 3"></iframe></div>
-      <div class="vid-card reveal"><iframe src="https://www.youtube.com/embed/qPfG4vMe7Ic" allowfullscreen loading="lazy" title="YouTube Work 4"></iframe></div>
-    </div>
-
-    <!-- Video Edits -->
-    <p class="works-cat-title reveal">Video Edits</p>
-    <div class="vid-grid">
-      <div class="vid-card reveal"><iframe src="https://www.youtube.com/embed/xhW5M9KNFXo" allowfullscreen loading="lazy" title="Video Edit 1"></iframe></div>
-      <div class="vid-card reveal"><iframe src="https://www.youtube.com/embed/ni-NiIhS82c" allowfullscreen loading="lazy" title="Video Edit 2"></iframe></div>
-      <div class="vid-card reveal"><iframe src="https://www.youtube.com/embed/x0bF7LRzyRw" allowfullscreen loading="lazy" title="Video Edit 3"></iframe></div>
-    </div>
-
-    <!-- Political -->
-    <p class="works-cat-title reveal">Political Campaign Works</p>
-    <div class="vid-grid">
-      <div class="vid-card reveal"><iframe src="https://www.youtube.com/embed/dy_NyJ886Mk" allowfullscreen loading="lazy" title="Political Work 1"></iframe></div>
-      <div class="vid-card reveal"><iframe src="https://www.youtube.com/embed/0doJYZxsY8Y" allowfullscreen loading="lazy" title="Political Work 2"></iframe></div>
-      <div class="vid-card reveal"><iframe src="https://www.youtube.com/embed/slrKbImyruI" allowfullscreen loading="lazy" title="Political Work 3"></iframe></div>
-    </div>
-
-    <!-- Reels -->
-    <p class="works-cat-title reveal">Reels & Shorts</p>
-    <div class="reel-grid">
-      <div class="reel-card reveal"><iframe src="https://www.youtube.com/embed/F8mqExGd_I4" allowfullscreen loading="lazy" title="Reel 1"></iframe></div>
-      <div class="reel-card reveal"><iframe src="https://www.youtube.com/embed/VC8w3gq6ZU4" allowfullscreen loading="lazy" title="Reel 2"></iframe></div>
-      <div class="reel-card reveal"><iframe src="https://www.youtube.com/embed/kiWC3Cte3W0" allowfullscreen loading="lazy" title="Reel 3"></iframe></div>
-      <div class="reel-card reveal"><iframe src="https://www.youtube.com/embed/aj3pU_iUr2E" allowfullscreen loading="lazy" title="Reel 4"></iframe></div>
-      <div class="reel-card reveal"><iframe src="https://www.youtube.com/embed/O-FeX0ahgX4" allowfullscreen loading="lazy" title="Reel 5"></iframe></div>
-    </div>
-
-    <!-- Design & Thumbnails -->
-    <p class="works-cat-title reveal">Design & Thumbnail Works</p>
-    <div class="gallery-grid">
-      <div class="gallery-item reveal"><img src="images/thumb1.jpg" alt="Thumbnail 1" loading="lazy"><div class="gallery-overlay"></div></div>
-      <div class="gallery-item reveal"><img src="images/thumb2.jpg" alt="Thumbnail 2" loading="lazy"><div class="gallery-overlay"></div></div>
-      <div class="gallery-item reveal"><img src="images/thumb3.jpg" alt="Thumbnail 3" loading="lazy"><div class="gallery-overlay"></div></div>
-      <div class="gallery-item reveal"><img src="images/thumb4.jpg" alt="Thumbnail 4" loading="lazy"><div class="gallery-overlay"></div></div>
-      <div class="gallery-item reveal"><img src="images/thumb5.jpg" alt="Thumbnail 5" loading="lazy"><div class="gallery-overlay"></div></div>
-      <div class="gallery-item reveal"><img src="images/thumb6.jpg" alt="Thumbnail 6" loading="lazy"><div class="gallery-overlay"></div></div>
-      <div class="gallery-item reveal"><img src="images/thumb7.jpg" alt="Thumbnail 7" loading="lazy"><div class="gallery-overlay"></div></div>
-      <div class="gallery-item reveal"><img src="images/thumb8.jpg" alt="Thumbnail 8" loading="lazy"><div class="gallery-overlay"></div></div>
-      <div class="gallery-item reveal"><img src="images/thumb9.jpg" alt="Thumbnail 9" loading="lazy"><div class="gallery-overlay"></div></div>
-      <div class="gallery-item reveal"><img src="images/thumb10.jpg" alt="Thumbnail 10" loading="lazy"><div class="gallery-overlay"></div></div>
-      <div class="gallery-item reveal"><img src="images/design1.jpg" alt="Design 1" loading="lazy"><div class="gallery-overlay"></div></div>
-      <div class="gallery-item reveal"><img src="images/design2.jpg" alt="Design 2" loading="lazy"><div class="gallery-overlay"></div></div>
-      <div class="gallery-item reveal"><img src="images/design3.jpg" alt="Design 3" loading="lazy"><div class="gallery-overlay"></div></div>
-      <div class="gallery-item reveal"><img src="images/design4.jpg" alt="Design 4" loading="lazy"><div class="gallery-overlay"></div></div>
-      <div class="gallery-item reveal"><img src="images/design5.jpg" alt="Design 5" loading="lazy"><div class="gallery-overlay"></div></div>
-      <div class="gallery-item reveal"><img src="images/design6.jpg" alt="Design 6" loading="lazy"><div class="gallery-overlay"></div></div>
-      <div class="gallery-item reveal"><img src="images/design7.jpg" alt="Design 7" loading="lazy"><div class="gallery-overlay"></div></div>
-      <div class="gallery-item reveal"><img src="images/design8.jpg" alt="Design 8" loading="lazy"><div class="gallery-overlay"></div></div>
-      <div class="gallery-item reveal"><img src="images/design9.jpg" alt="Design 9" loading="lazy"><div class="gallery-overlay"></div></div>
-      <div class="gallery-item reveal"><img src="images/design10.jpg" alt="Design 10" loading="lazy"><div class="gallery-overlay"></div></div>
-      <div class="gallery-item reveal"><img src="images/design11.jpg" alt="Design 11" loading="lazy"><div class="gallery-overlay"></div></div>
-      <div class="gallery-item reveal"><img src="images/design12.jpg" alt="Design 12" loading="lazy"><div class="gallery-overlay"></div></div>
-    </div>
-
-  </div>
-</section>
-
-<!-- ===================== CONTACT ===================== -->
-<section id="contact" class="section contact-section">
-  <div class="section-inner">
-    <p class="label-tag reveal">Get in Touch</p>
-
-    <div class="contact-wrap">
-      <div class="contact-info reveal">
-        <h2 class="section-h">Let's Build Something Great Together</h2>
-        <p class="section-sub">Have a project in mind? I'd love to hear about it. Reach out and let's make it happen — fast turnaround, quality guaranteed.</p>
-
-        <div class="contact-detail">
-          <div class="c-detail-item">
-            <div class="c-icon">📧</div>
-            <span>lokeshbalineni111@gmail.com</span>
-          </div>
-          <div class="c-detail-item">
-            <div class="c-icon">📍</div>
-            <span>Andhra Pradesh, India</span>
-          </div>
-          <div class="c-detail-item">
-            <div class="c-icon">⚡</div>
-            <span>Usually replies within 24 hours</span>
+    <section class="section about-section" id="about">
+      <div class="section-wrap">
+        <div class="section-kicker reveal"><span>01</span> / A LITTLE ABOUT ME</div>
+        <div class="about-layout">
+          <div class="about-heading reveal"><h2>Good stories<br>deserve <em>great edits.</em></h2></div>
+          <div class="about-copy reveal">
+            <p class="lead">I'm <strong>Lokesh Balineni</strong> — a Video Editor and Graphic Designer with <strong>5+ years</strong> of hands-on experience turning raw footage into high-retention content.</p>
+            <p>I specialize in <strong>YouTube long-form edits</strong>, <strong>Reels &amp; Shorts</strong>, <strong>political campaign videos</strong>, and scroll-stopping social media content. Every cut, color grade, and graphic I deliver is built to keep viewers watching — and clients coming back.</p>
+            <a class="inline-link" href="#contact">Have a project in mind? <span>↗</span></a>
           </div>
         </div>
+        <div class="stats-row">
+          <div class="stat reveal"><strong>5<span>+</span></strong><small>YEARS EXPERIENCE</small></div>
+          <div class="stat reveal"><strong>200<span>+</span></strong><small>VIDEOS EDITED</small></div>
+          <div class="stat reveal"><strong>50<span>+</span></strong><small>HAPPY CLIENTS</small></div>
+          <div class="stat reveal"><strong>10M<span>+</span></strong><small>TOTAL VIEWS</small></div>
+        </div>
+        <div class="tool-strip reveal">
+          <span class="tool-label">TOOLS OF THE TRADE</span>
+          <div class="tool-list"><span>Premiere Pro</span><span>After Effects</span><span>Photoshop</span><span>Final Cut Pro</span><span>DaVinci Resolve</span><span>Illustrator</span></div>
+        </div>
       </div>
+    </section>
 
-      <form action="https://formspree.io/f/mnjnkywy" method="POST" class="contact-form reveal" id="contactForm">
-        <div class="form-row">
-          <div class="form-field">
-            <label class="form-label">Name</label>
-            <input type="text" name="name" placeholder="Your name" required>
+    <section class="section services-section" id="services">
+      <div class="section-wrap">
+        <div class="section-kicker reveal"><span>02</span> / WHAT I DO</div>
+        <div class="section-title-row reveal"><h2>From first cut<br>to <em>final frame.</em></h2><p>Creative services built around clarity, pace and visual impact.</p></div>
+        <div class="services-grid">
+          <article class="service-card reveal"><span class="service-number">01</span><div class="service-icon">▶</div><h3>YouTube<br>Long-form</h3><p>Story-led edits that hold attention and give every moment a purpose.</p><span class="service-arrow">↗</span></article>
+          <article class="service-card reveal"><span class="service-number">02</span><div class="service-icon">▣</div><h3>Shorts<br>&amp; Reels</h3><p>Fast, engaging vertical content designed for social-first viewing.</p><span class="service-arrow">↗</span></article>
+          <article class="service-card reveal"><span class="service-number">03</span><div class="service-icon">✳</div><h3>Political<br>Campaigns</h3><p>High-impact campaign films, messaging edits and event highlights.</p><span class="service-arrow">↗</span></article>
+          <article class="service-card reveal"><span class="service-number">04</span><div class="service-icon">⌁</div><h3>Explainer<br>Videos</h3><p>Clear visual storytelling that makes complex ideas easy to follow.</p><span class="service-arrow">↗</span></article>
+          <article class="service-card reveal"><span class="service-number">05</span><div class="service-icon">▧</div><h3>Thumbnails<br>&amp; Posters</h3><p>Distinctive designs that communicate the idea at a glance.</p><span class="service-arrow">↗</span></article>
+          <article class="service-card reveal"><span class="service-number">06</span><div class="service-icon">◉</div><h3>Color<br>Grading</h3><p>Polished, consistent looks that add mood and cinematic depth.</p><span class="service-arrow">↗</span></article>
+          <article class="service-card reveal"><span class="service-number">07</span><div class="service-icon">✣</div><h3>Motion<br>Graphics</h3><p>Purposeful animation and graphic elements that bring stories alive.</p><span class="service-arrow">↗</span></article>
+          <article class="service-card service-note reveal"><span>THE APPROACH</span><p>Every project starts with a story. The edit makes it unforgettable.</p><a href="#contact">Work with me ↗</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section works-section" id="works">
+      <div class="section-wrap">
+        <div class="section-kicker reveal"><span>03</span> / SELECTED WORK</div>
+        <div class="section-title-row works-title-row reveal"><h2>A few things<br>I've <em>put together.</em></h2><p>A selection of video edits, campaign work and design pieces. Play the videos to see the work in motion.</p></div>
+        <div class="works-intro reveal"><span>VIDEO PORTFOLIO</span><span>PLAY TO VIEW ↗</span></div>
+        <div class="work-category">
+      <div class="category-heading"><h3>YouTube</h3><span>04 PROJECTS</span></div>
+      <div class="video-grid "><article class="video-card reveal landscape">
+          <div class="video-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/ub9uCfzpmis?rel=0&modestbranding=1" title="YouTube Edit 01" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
           </div>
-          <div class="form-field">
-            <label class="form-label">Email</label>
-            <input type="email" name="email" placeholder="your@email.com" required>
+          <div class="video-caption"><span>YouTube</span><strong>YouTube Edit 01</strong></div>
+        </article><article class="video-card reveal landscape">
+          <div class="video-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/5Gs5ftzyfPo?rel=0&modestbranding=1" title="YouTube Edit 02" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
           </div>
-        </div>
-        <div class="form-field">
-          <label class="form-label">Project Type</label>
-          <select name="project_type">
-            <option value="">Select a service...</option>
-            <option>YouTube Long-form Edit</option>
-            <option>Shorts / Reels</option>
-            <option>Political Campaign Video</option>
-            <option>Thumbnail Design</option>
-            <option>Explainer Video</option>
-            <option>Other</option>
-          </select>
-        </div>
-        <div class="form-field">
-          <label class="form-label">Message</label>
-          <textarea name="message" placeholder="Tell me about your project, timeline, and budget..." required></textarea>
-        </div>
-        <button type="submit" class="send-btn">Send Message →</button>
-      </form>
+          <div class="video-caption"><span>YouTube</span><strong>YouTube Edit 02</strong></div>
+        </article><article class="video-card reveal landscape">
+          <div class="video-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/LJbTXe42dTM?rel=0&modestbranding=1" title="YouTube Edit 03" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="video-caption"><span>YouTube</span><strong>YouTube Edit 03</strong></div>
+        </article><article class="video-card reveal landscape">
+          <div class="video-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/qPfG4vMe7Ic?rel=0&modestbranding=1" title="YouTube Edit 04" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="video-caption"><span>YouTube</span><strong>YouTube Edit 04</strong></div>
+        </article></div>
+    </div><div class="work-category">
+      <div class="category-heading"><h3>Video Edits</h3><span>03 PROJECTS</span></div>
+      <div class="video-grid "><article class="video-card reveal landscape">
+          <div class="video-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/xhW5M9KNFXo?rel=0&modestbranding=1" title="Video Edit 01" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="video-caption"><span>Video Edits</span><strong>Video Edit 01</strong></div>
+        </article><article class="video-card reveal landscape">
+          <div class="video-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/ni-NiIhS82c?rel=0&modestbranding=1" title="Video Edit 02" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="video-caption"><span>Video Edits</span><strong>Video Edit 02</strong></div>
+        </article><article class="video-card reveal landscape">
+          <div class="video-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/x0bF7LRzyRw?rel=0&modestbranding=1" title="Video Edit 03" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="video-caption"><span>Video Edits</span><strong>Video Edit 03</strong></div>
+        </article></div>
+    </div><div class="work-category">
+      <div class="category-heading"><h3>Political Campaigns</h3><span>03 PROJECTS</span></div>
+      <div class="video-grid "><article class="video-card reveal landscape">
+          <div class="video-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/dy_NyJ886Mk?rel=0&modestbranding=1" title="Campaign Film 01" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="video-caption"><span>Political Campaigns</span><strong>Campaign Film 01</strong></div>
+        </article><article class="video-card reveal landscape">
+          <div class="video-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/0doJYZxsY8Y?rel=0&modestbranding=1" title="Campaign Film 02" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="video-caption"><span>Political Campaigns</span><strong>Campaign Film 02</strong></div>
+        </article><article class="video-card reveal landscape">
+          <div class="video-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/slrKbImyruI?rel=0&modestbranding=1" title="Campaign Film 03" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="video-caption"><span>Political Campaigns</span><strong>Campaign Film 03</strong></div>
+        </article></div>
+    </div><div class="work-category">
+      <div class="category-heading"><h3>Reels & Shorts</h3><span>05 PROJECTS</span></div>
+      <div class="video-grid reel-grid"><article class="video-card reveal reel">
+          <div class="video-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/F8mqExGd_I4?rel=0&modestbranding=1" title="Reel 01" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="video-caption"><span>Reels & Shorts</span><strong>Reel 01</strong></div>
+        </article><article class="video-card reveal reel">
+          <div class="video-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/VC8w3gq6ZU4?rel=0&modestbranding=1" title="Reel 02" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="video-caption"><span>Reels & Shorts</span><strong>Reel 02</strong></div>
+        </article><article class="video-card reveal reel">
+          <div class="video-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/kiWC3Cte3W0?rel=0&modestbranding=1" title="Reel 03" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="video-caption"><span>Reels & Shorts</span><strong>Reel 03</strong></div>
+        </article><article class="video-card reveal reel">
+          <div class="video-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/aj3pU_iUr2E?rel=0&modestbranding=1" title="Reel 04" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="video-caption"><span>Reels & Shorts</span><strong>Reel 04</strong></div>
+        </article><article class="video-card reveal reel">
+          <div class="video-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/O-FeX0ahgX4?rel=0&modestbranding=1" title="Reel 05" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="video-caption"><span>Reels & Shorts</span><strong>Reel 05</strong></div>
+        </article></div>
     </div>
-  </div>
-</section>
+        <div class="design-heading"><div class="category-heading"><h3>Design &amp; Thumbnail Work</h3><span>22 VISUALS</span></div><p class="design-note">A selection of thumbnail concepts and graphic design pieces. Replace the sample artwork with your original project exports whenever you're ready.</p></div>
+        <div class="art-grid"><button class="art-card reveal" type="button" data-image="images/thumb1.svg" aria-label="Open thumbnail design 1">
+      <img src="images/thumb1.svg" alt="Thumbnail design 1" loading="lazy"><span class="art-index">THUMBNAIL / 01</span><span class="art-open" aria-hidden="true">↗</span>
+    </button><button class="art-card reveal" type="button" data-image="images/thumb2.svg" aria-label="Open thumbnail design 2">
+      <img src="images/thumb2.svg" alt="Thumbnail design 2" loading="lazy"><span class="art-index">THUMBNAIL / 02</span><span class="art-open" aria-hidden="true">↗</span>
+    </button><button class="art-card reveal" type="button" data-image="images/thumb3.svg" aria-label="Open thumbnail design 3">
+      <img src="images/thumb3.svg" alt="Thumbnail design 3" loading="lazy"><span class="art-index">THUMBNAIL / 03</span><span class="art-open" aria-hidden="true">↗</span>
+    </button><button class="art-card reveal" type="button" data-image="images/thumb4.svg" aria-label="Open thumbnail design 4">
+      <img src="images/thumb4.svg" alt="Thumbnail design 4" loading="lazy"><span class="art-index">THUMBNAIL / 04</span><span class="art-open" aria-hidden="true">↗</span>
+    </button><button class="art-card reveal" type="button" data-image="images/thumb5.svg" aria-label="Open thumbnail design 5">
+      <img src="images/thumb5.svg" alt="Thumbnail design 5" loading="lazy"><span class="art-index">THUMBNAIL / 05</span><span class="art-open" aria-hidden="true">↗</span>
+    </button><button class="art-card reveal" type="button" data-image="images/thumb6.svg" aria-label="Open thumbnail design 6">
+      <img src="images/thumb6.svg" alt="Thumbnail design 6" loading="lazy"><span class="art-index">THUMBNAIL / 06</span><span class="art-open" aria-hidden="true">↗</span>
+    </button><button class="art-card reveal" type="button" data-image="images/thumb7.svg" aria-label="Open thumbnail design 7">
+      <img src="images/thumb7.svg" alt="Thumbnail design 7" loading="lazy"><span class="art-index">THUMBNAIL / 07</span><span class="art-open" aria-hidden="true">↗</span>
+    </button><button class="art-card reveal" type="button" data-image="images/thumb8.svg" aria-label="Open thumbnail design 8">
+      <img src="images/thumb8.svg" alt="Thumbnail design 8" loading="lazy"><span class="art-index">THUMBNAIL / 08</span><span class="art-open" aria-hidden="true">↗</span>
+    </button><button class="art-card reveal" type="button" data-image="images/thumb9.svg" aria-label="Open thumbnail design 9">
+      <img src="images/thumb9.svg" alt="Thumbnail design 9" loading="lazy"><span class="art-index">THUMBNAIL / 09</span><span class="art-open" aria-hidden="true">↗</span>
+    </button><button class="art-card reveal" type="button" data-image="images/thumb10.svg" aria-label="Open thumbnail design 10">
+      <img src="images/thumb10.svg" alt="Thumbnail design 10" loading="lazy"><span class="art-index">THUMBNAIL / 10</span><span class="art-open" aria-hidden="true">↗</span>
+    </button><button class="art-card reveal" type="button" data-image="images/design1.svg" aria-label="Open graphic design 1">
+      <img src="images/design1.svg" alt="Graphic design 1" loading="lazy"><span class="art-index">GRAPHIC DESIGN / 01</span><span class="art-open" aria-hidden="true">↗</span>
+    </button><button class="art-card reveal" type="button" data-image="images/design2.svg" aria-label="Open graphic design 2">
+      <img src="images/design2.svg" alt="Graphic design 2" loading="lazy"><span class="art-index">GRAPHIC DESIGN / 02</span><span class="art-open" aria-hidden="true">↗</span>
+    </button><button class="art-card reveal" type="button" data-image="images/design3.svg" aria-label="Open graphic design 3">
+      <img src="images/design3.svg" alt="Graphic design 3" loading="lazy"><span class="art-index">GRAPHIC DESIGN / 03</span><span class="art-open" aria-hidden="true">↗</span>
+    </button><button class="art-card reveal" type="button" data-image="images/design4.svg" aria-label="Open graphic design 4">
+      <img src="images/design4.svg" alt="Graphic design 4" loading="lazy"><span class="art-index">GRAPHIC DESIGN / 04</span><span class="art-open" aria-hidden="true">↗</span>
+    </button><button class="art-card reveal" type="button" data-image="images/design5.svg" aria-label="Open graphic design 5">
+      <img src="images/design5.svg" alt="Graphic design 5" loading="lazy"><span class="art-index">GRAPHIC DESIGN / 05</span><span class="art-open" aria-hidden="true">↗</span>
+    </button><button class="art-card reveal" type="button" data-image="images/design6.svg" aria-label="Open graphic design 6">
+      <img src="images/design6.svg" alt="Graphic design 6" loading="lazy"><span class="art-index">GRAPHIC DESIGN / 06</span><span class="art-open" aria-hidden="true">↗</span>
+    </button><button class="art-card reveal" type="button" data-image="images/design7.svg" aria-label="Open graphic design 7">
+      <img src="images/design7.svg" alt="Graphic design 7" loading="lazy"><span class="art-index">GRAPHIC DESIGN / 07</span><span class="art-open" aria-hidden="true">↗</span>
+    </button><button class="art-card reveal" type="button" data-image="images/design8.svg" aria-label="Open graphic design 8">
+      <img src="images/design8.svg" alt="Graphic design 8" loading="lazy"><span class="art-index">GRAPHIC DESIGN / 08</span><span class="art-open" aria-hidden="true">↗</span>
+    </button><button class="art-card reveal" type="button" data-image="images/design9.svg" aria-label="Open graphic design 9">
+      <img src="images/design9.svg" alt="Graphic design 9" loading="lazy"><span class="art-index">GRAPHIC DESIGN / 09</span><span class="art-open" aria-hidden="true">↗</span>
+    </button><button class="art-card reveal" type="button" data-image="images/design10.svg" aria-label="Open graphic design 10">
+      <img src="images/design10.svg" alt="Graphic design 10" loading="lazy"><span class="art-index">GRAPHIC DESIGN / 10</span><span class="art-open" aria-hidden="true">↗</span>
+    </button><button class="art-card reveal" type="button" data-image="images/design11.svg" aria-label="Open graphic design 11">
+      <img src="images/design11.svg" alt="Graphic design 11" loading="lazy"><span class="art-index">GRAPHIC DESIGN / 11</span><span class="art-open" aria-hidden="true">↗</span>
+    </button><button class="art-card reveal" type="button" data-image="images/design12.svg" aria-label="Open graphic design 12">
+      <img src="images/design12.svg" alt="Graphic design 12" loading="lazy"><span class="art-index">GRAPHIC DESIGN / 12</span><span class="art-open" aria-hidden="true">↗</span>
+    </button></div>
+      </div>
+    </section>
 
-<!-- FOOTER -->
-<footer class="footer">
-  <div class="footer-left">
-    © 2026 <span>Lokesh Balineni</span> — Video Editor & Graphic Designer
-  </div>
-  <div class="footer-right">Made with ✦ in Andhra Pradesh</div>
-</footer>
+    <section class="contact-section" id="contact">
+      <div class="section-wrap">
+        <div class="section-kicker reveal"><span>04</span> / GET IN TOUCH</div>
+        <div class="contact-layout">
+          <div class="contact-copy reveal"><p class="contact-overline">HAVE A GOOD ONE IN MIND?</p><h2>Let's make<br>something <em>matter.</em></h2><p>Tell me a little about your project. Let's turn your idea into something people want to watch.</p>
+            <a class="contact-email" href="mailto:lokeshbalineni111@gmail.com">lokeshbalineni111@gmail.com <span>↗</span></a>
+            <div class="contact-meta"><span>ANDHRA PRADESH, INDIA</span><span>REPLIES WITHIN 24 HOURS</span></div>
+          </div>
+          <form class="contact-form reveal" id="contactForm" action="https://formspree.io/f/mnjnkywy" method="POST">
+            <div class="form-heading"><span>PROJECT ENQUIRY</span><span>LET'S TALK ↘</span></div>
+            <label>Your name<input type="text" name="name" placeholder="Name" autocomplete="name" required></label>
+            <label>Email address<input type="email" name="email" placeholder="you@example.com" autocomplete="email" required></label>
+            <label>What do you need?
+              <select name="project_type" required><option value="" disabled selected>Select a service</option><option>YouTube Long-form Edit</option><option>Shorts / Reels</option><option>Political Campaign Video</option><option>Thumbnail Design</option><option>Explainer Video</option><option>Other</option></select>
+            </label>
+            <label>Tell me about your project<textarea name="message" rows="4" placeholder="Project details, timeline and budget..." required></textarea></label>
+            <button class="submit-button" type="submit"><span>Send enquiry</span><span>↗</span></button>
+            <p class="form-note" id="formNote">Your message will be sent securely through the contact form.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
 
-<script src="script.js"></script>
+  <footer class="site-footer">
+    <a class="footer-brand" href="#home">LOKESH BALINENI<span>.</span></a>
+    <p>Video Editor &amp; Graphic Designer</p>
+    <a href="#home" class="back-top">BACK TO TOP ↑</a>
+    <small>© <span id="year">2026</span> LOKESH BALINENI. ALL RIGHTS RESERVED.</small>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Design preview" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close preview">×</button>
+    <img id="lightboxImage" src="" alt="Expanded design preview">
+  </div>
+  <script src="script.js"></script>
 </body>
 </html>
