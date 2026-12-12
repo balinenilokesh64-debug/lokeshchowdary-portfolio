@@ -59,40 +59,6 @@
     revealItems.forEach(item => item.classList.add("is-visible"));
   }
 
-  const lightbox = document.getElementById("lightbox");
-  const lightboxImage = document.getElementById("lightboxImage");
-  const lightboxClose = document.getElementById("lightboxClose");
-  let previousFocus = null;
-
-  const closeLightbox = () => {
-    if (!lightbox) return;
-    lightbox.classList.remove("open");
-    lightbox.setAttribute("aria-hidden", "true");
-    document.body.style.overflow = "";
-    if (previousFocus) previousFocus.focus();
-  };
-
-  document.querySelectorAll(".art-card").forEach(card => {
-    card.addEventListener("click", () => {
-      if (!lightbox || !lightboxImage) return;
-      previousFocus = card;
-      lightboxImage.src = card.dataset.image;
-      lightboxImage.alt = card.querySelector("img")?.alt || "Portfolio design preview";
-      lightbox.classList.add("open");
-      lightbox.setAttribute("aria-hidden", "false");
-      document.body.style.overflow = "hidden";
-      lightboxClose?.focus();
-    });
-  });
-
-  lightboxClose?.addEventListener("click", closeLightbox);
-  lightbox?.addEventListener("click", event => {
-    if (event.target === lightbox) closeLightbox();
-  });
-  document.addEventListener("keydown", event => {
-    if (event.key === "Escape" && lightbox?.classList.contains("open")) closeLightbox();
-  });
-
   const form = document.getElementById("contactForm");
   const submitButton = form?.querySelector(".submit-button");
   const formNote = document.getElementById("formNote");
