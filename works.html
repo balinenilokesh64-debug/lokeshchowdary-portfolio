@@ -4,13 +4,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Video, Political and YouTube works by Lokesh Balineni">
+  <meta name="description" content="Design, Video, Political and YouTube Works by Lokesh Balineni">
   <title>Selected Works | Lokesh Balineni</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body class="works-page">
 
 <header class="header">
@@ -24,7 +27,7 @@
   </nav>
 
   <a href="index.html#contact" class="header-button">Let's Connect ↗</a>
-  <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
 </header>
 
 <main>
@@ -32,11 +35,11 @@
   <section class="works-intro">
     <p class="section-label">PORTFOLIO / SELECTED PROJECTS</p>
     <h1>My <span>Works.</span></h1>
-    <p>A collection of stories, campaigns and creative projects.</p>
+    <p>A collection of designs, stories, campaigns and creative projects.</p>
   </section>
 
   <div class="slide-controls">
-    <span id="slideCounter">01 / 03</span>
+    <span id="slideCounter">01 / 04</span>
 
     <div class="slide-arrows">
       <button id="prevSlide" aria-label="Previous category">←</button>
@@ -45,18 +48,32 @@
   </div>
 
   <div class="category-tabs">
-    <button class="tab active" data-slide="0">01 — VIDEO WORKS</button>
-    <button class="tab" data-slide="1">02 — POLITICAL WORKS</button>
-    <button class="tab" data-slide="2">03 — YOUTUBE WORKS</button>
+    <button class="tab active" data-slide="0">01 — DESIGN</button>
+    <button class="tab" data-slide="1">02 — VIDEO</button>
+    <button class="tab" data-slide="2">03 — POLITICAL</button>
+    <button class="tab" data-slide="3">04 — YOUTUBE</button>
   </div>
 
-  <div class="category-slider" id="categorySlider">
+  <div class="category-slider">
 
-    <section class="category-slide active" id="video">
-
+    <!-- DESIGN WORKS -->
+    <section class="category-slide active" id="design">
       <div class="category-title">
         <div>
-          <p>01 / VIDEO EDITING</p>
+          <p>01 / GRAPHIC DESIGN</p>
+          <h2>Design <span>Works.</span></h2>
+        </div>
+        <span class="category-count">12 PROJECTS</span>
+      </div>
+
+      <div class="design-grid" id="designGallery"></div>
+    </section>
+
+    <!-- VIDEO WORKS -->
+    <section class="category-slide" id="video">
+      <div class="category-title">
+        <div>
+          <p>02 / VIDEO EDITING</p>
           <h2>Video <span>Works.</span></h2>
         </div>
         <span class="category-count">05 PROJECTS</span>
@@ -65,11 +82,11 @@
       <div class="video-grid" id="videoGallery"></div>
     </section>
 
+    <!-- POLITICAL WORKS -->
     <section class="category-slide" id="political">
-
       <div class="category-title">
         <div>
-          <p>02 / POLITICAL CAMPAIGNS</p>
+          <p>03 / POLITICAL CAMPAIGNS</p>
           <h2>Political <span>Works.</span></h2>
         </div>
         <span class="category-count">09 PROJECTS</span>
@@ -78,11 +95,11 @@
       <div class="video-grid" id="politicalGallery"></div>
     </section>
 
+    <!-- YOUTUBE WORKS -->
     <section class="category-slide" id="youtube">
-
       <div class="category-title">
         <div>
-          <p>03 / DIGITAL CONTENT</p>
+          <p>04 / DIGITAL CONTENT</p>
           <h2>YouTube <span>Works.</span></h2>
         </div>
         <span class="category-count">04 PROJECTS</span>
