@@ -1,118 +1,89 @@
 
-const IMAGE_BASE =
-  "https://raw.githubusercontent.com/balinenilokesh64-debug/lokeshchowdary-portfolio/main/images/";
+/* =================================
+   LOKESH BALINENI PORTFOLIO
+   YOUTUBE VIDEO COLLECTION
+================================= */
 
-const projects = {
-  design: [
-    "design.jpg",
-    "design1.jpg",
-    "design2.jpg",
-    "design3.jpg",
-    "design4.jpg",
-    "design5.jpg",
-    "design6.jpg",
-    "design7.jpg",
-    "design8.jpg",
-    "design9.jpg",
-    "design10.jpg",
-    "design11.jpg",
-    "design12.jpg",
-    "food.jpg",
-    "hand.png.png"
+const videoProjects = {
+  video: [
+    "xhW5M9KNFXo",
+    "ni-NiIhS82c",
+    "x0bF7LRzyRw",
+    "Lf9GzoqHu6s",
+    "C62CXvO0Zg0"
   ],
+
   political: [
-    "political.jpg"
+    "dy_NyJ886Mk",
+    "0doJYZxsY8Y",
+    "slrKbImyruI",
+    "kW_vmdV-KIk",
+    "tTDbV0mGAV8",
+    "VIAQVyj-vqU",
+    "u_iWP5Cw5kE",
+    "qEYAS0MHPbI",
+    "DlVxYvITpJk"
   ],
+
   youtube: [
-    "youtube.jpg",
-    "thumb1.jpg",
-    "thumb2.jpg",
-    "thumb3.jpg",
-    "thumb4.jpg",
-    "thumb5.jpg",
-    "thumb6.jpg",
-    "thumb7.jpg",
-    "thumb8.jpg",
-    "thumb9.jpg",
-    "thumb10.jpg",
-    "thumbs.jpg"
+    "ub9uCfzpmis",
+    "5Gs5ftzyfPo",
+    "LJbTXe42dTM",
+    "qPfG4vMe7Ic"
   ]
 };
 
-document.querySelectorAll("#year").forEach(el => {
-  el.textContent = new Date().getFullYear();
-});
+/* LOAD VIDEOS */
 
-// Build galleries and detect image aspect ratio
-const allImages = [];
+function loadVideos(category, elementId) {
+  const container = document.getElementById(elementId);
 
-function buildGallery(category, galleryId) {
-  const gallery = document.getElementById(galleryId);
-  if (!gallery) return;
+  if (!container) return;
 
-  projects[category].forEach((filename, index) => {
-    const item = document.createElement("div");
-    item.className = "gallery-item";
+  videoProjects[category].forEach((videoId, index) => {
 
-    const img = document.createElement("img");
-    img.src = IMAGE_BASE + encodeURIComponent(filename);
-    img.alt = category + " project " + (index + 1);
-    img.loading = "lazy";
+    const card = document.createElement("div");
+    card.className = "video-card";
 
-    const label = document.createElement("div");
-    label.className = "image-label";
-    label.textContent = filename;
+    const frame = document.createElement("iframe");
 
-    img.onload = () => {
-      const ratio = img.naturalWidth / img.naturalHeight;
+    frame.src = `https://www.youtube-nocookie.com/embed/${videoId}`;
+    frame.title = `${category} video ${index + 1}`;
+    frame.loading = "lazy";
 
-      // Landscape images get their own full-width row.
-      // Square and portrait images appear in the 3-column gallery.
-      if (ratio >= 1.45) {
-        item.classList.add("wide");
-      } else {
-        item.classList.add("square");
-      }
-    };
+    frame.allow =
+      "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
 
-    img.onerror = () => {
-      item.classList.add("failed");
-    };
+    frame.referrerPolicy = "strict-origin-when-cross-origin";
+    frame.allowFullscreen = true;
 
-    item.appendChild(img);
-    item.appendChild(label);
-    gallery.appendChild(item);
+    const number = document.createElement("span");
+    number.className = "video-number";
 
-    allImages.push({
-      src: img.src,
-      element: item,
-      category
-    });
+    number.textContent =
+      `${String(index + 1).padStart(2, "0")} / ` +
+      `${String(videoProjects[category].length).padStart(2, "0")}`;
 
-    item.addEventListener("click", () => {
-      const visible = allImages.filter(entry =>
-        entry.category === category &&
-        !entry.element.classList.contains("failed")
-      );
-      openLightbox(visible, visible.indexOf(
-        visible.find(entry => entry.element === item)
-      ));
-    });
+    card.appendChild(frame);
+    card.appendChild(number);
+
+    container.appendChild(card);
   });
 }
 
-buildGallery("design", "designGallery");
-buildGallery("political", "politicalGallery");
-buildGallery("youtube", "youtubeGallery");
+loadVideos("video", "videoGallery");
+loadVideos("political", "politicalGallery");
+loadVideos("youtube", "youtubeGallery");
 
-// Main category slider
+/* CATEGORY SLIDER */
+
 const slides = [...document.querySelectorAll(".category-slide")];
 const tabs = [...document.querySelectorAll(".tab")];
-const counter = document.getElementById("slideCounter");
 
 let currentSlide = 0;
 
 function showSlide(index) {
+
   if (!slides.length) return;
 
   currentSlide = (index + slides.length) % slides.length;
@@ -125,13 +96,24 @@ function showSlide(index) {
     tab.classList.toggle("active", i === currentSlide);
   });
 
+  const counter = document.getElementById("slideCounter");
+
   if (counter) {
     counter.textContent =
-      String(currentSlide + 1).padStart(2, "0") +
-      " / " +
-      String(slides.length).padStart(2, "0");
+      `${String(currentSlide + 1).padStart(2, "0")} / ` +
+      `${String(slides.length).padStart(2, "0")}`;
+  }
+
+  if (slides[currentSlide]) {
+    history.replaceState(
+      null,
+      "",
+      "#" + slides[currentSlide].id
+    );
   }
 }
+
+/* PREVIOUS AND NEXT */
 
 document.getElementById("prevSlide")?.addEventListener("click", () => {
   showSlide(currentSlide - 1);
@@ -141,77 +123,78 @@ document.getElementById("nextSlide")?.addEventListener("click", () => {
   showSlide(currentSlide + 1);
 });
 
+/* CATEGORY TABS */
+
 tabs.forEach(tab => {
+
   tab.addEventListener("click", () => {
     showSlide(Number(tab.dataset.slide));
   });
+
 });
 
-if (slides.length) {
-  const hash = window.location.hash.replace("#", "");
-  const hashIndex = slides.findIndex(slide => slide.id === hash);
-  showSlide(hashIndex >= 0 ? hashIndex : 0);
-}
+/* KEYBOARD NAVIGATION */
 
-// Keyboard navigation
 document.addEventListener("keydown", event => {
-  if (document.getElementById("lightbox")?.classList.contains("open")) {
-    if (event.key === "Escape") closeLightbox();
-    if (event.key === "ArrowRight") moveLightbox(1);
-    if (event.key === "ArrowLeft") moveLightbox(-1);
-    return;
+
+  const tag = document.activeElement?.tagName;
+
+  if (tag === "INPUT" || tag === "TEXTAREA") return;
+
+  if (event.key === "ArrowRight") {
+    showSlide(currentSlide + 1);
   }
 
-  if (event.key === "ArrowRight") showSlide(currentSlide + 1);
-  if (event.key === "ArrowLeft") showSlide(currentSlide - 1);
+  if (event.key === "ArrowLeft") {
+    showSlide(currentSlide - 1);
+  }
+
 });
 
-// Image lightbox
-const lightbox = document.getElementById("lightbox");
-const lightboxImage = document.getElementById("lightboxImage");
-const lightboxCounter = document.getElementById("lightboxCounter");
+/* OPEN CATEGORY FROM URL */
 
-let lightboxItems = [];
-let lightboxIndex = 0;
+if (slides.length) {
 
-function openLightbox(items, index) {
-  if (!lightbox || !items.length) return;
+  const initialCategory = window.location.hash.replace("#", "");
 
-  lightboxItems = items;
-  lightboxIndex = index;
-  updateLightbox();
-  lightbox.classList.add("open");
-  document.body.style.overflow = "hidden";
+  const initialIndex = slides.findIndex(
+    slide => slide.id === initialCategory
+  );
+
+  showSlide(initialIndex >= 0 ? initialIndex : 0);
 }
 
-function updateLightbox() {
-  const item = lightboxItems[lightboxIndex];
-  if (!item) return;
+/* MOBILE NAVIGATION */
 
-  lightboxImage.src = item.src;
-  lightboxCounter.textContent =
-    String(lightboxIndex + 1).padStart(2, "0") +
-    " / " +
-    String(lightboxItems.length).padStart(2, "0");
-}
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.querySelector(".nav-links");
 
-function moveLightbox(direction) {
-  if (!lightboxItems.length) return;
-  lightboxIndex =
-    (lightboxIndex + direction + lightboxItems.length) %
-    lightboxItems.length;
-  updateLightbox();
-}
+menuToggle?.addEventListener("click", () => {
 
-function closeLightbox() {
-  lightbox?.classList.remove("open");
-  document.body.style.overflow = "";
-}
+  const isOpen = navLinks.classList.toggle("open");
 
-document.getElementById("lightboxClose")?.addEventListener("click", closeLightbox);
-document.getElementById("lightboxPrev")?.addEventListener("click", () => moveLightbox(-1));
-document.getElementById("lightboxNext")?.addEventListener("click", () => moveLightbox(1));
+  menuToggle.textContent = isOpen ? "×" : "☰";
+  menuToggle.setAttribute("aria-expanded", String(isOpen));
 
-lightbox?.addEventListener("click", event => {
-  if (event.target === lightbox) closeLightbox();
+});
+
+navLinks?.querySelectorAll("a").forEach(link => {
+
+  link.addEventListener("click", () => {
+
+    navLinks.classList.remove("open");
+
+    if (menuToggle) {
+      menuToggle.textContent = "☰";
+      menuToggle.setAttribute("aria-expanded", "false");
+    }
+
+  });
+
+});
+
+/* CURRENT YEAR */
+
+document.querySelectorAll("#year").forEach(element => {
+  element.textContent = new Date().getFullYear();
 });
