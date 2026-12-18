@@ -1,8 +1,21 @@
 
-/* =================================
-   LOKESH BALINENI PORTFOLIO
-   YOUTUBE VIDEO COLLECTION
-================================= */
+const IMAGE_BASE =
+  "https://raw.githubusercontent.com/balinenilokesh64-debug/lokeshchowdary-portfolio/main/images/";
+
+const designImages = [
+  "design1.jpg",
+  "design2.jpg",
+  "design3.jpg",
+  "design4.jpg",
+  "design5.jpg",
+  "design6.jpg",
+  "design7.jpg",
+  "design8.jpg",
+  "design9.jpg",
+  "design10.jpg",
+  "design11.jpg",
+  "design12.jpg"
+];
 
 const videoProjects = {
   video: [
@@ -33,57 +46,75 @@ const videoProjects = {
   ]
 };
 
-/* LOAD VIDEOS */
+// DESIGN GALLERY
+function loadDesigns() {
+  const gallery = document.getElementById("designGallery");
+  if (!gallery) return;
 
+  designImages.forEach((filename, index) => {
+    const card = document.createElement("div");
+    card.className = "design-card";
+
+    const img = document.createElement("img");
+    img.src = IMAGE_BASE + filename;
+    img.alt = `Design project ${index + 1}`;
+    img.loading = "lazy";
+
+    img.onerror = () => card.remove();
+
+    const caption = document.createElement("span");
+    caption.textContent =
+      `${String(index + 1).padStart(2, "0")} / DESIGN`;
+
+    card.appendChild(img);
+    card.appendChild(caption);
+    gallery.appendChild(card);
+  });
+}
+
+// YOUTUBE VIDEO GALLERY
 function loadVideos(category, elementId) {
   const container = document.getElementById(elementId);
-
   if (!container) return;
 
   videoProjects[category].forEach((videoId, index) => {
-
     const card = document.createElement("div");
     card.className = "video-card";
 
     const frame = document.createElement("iframe");
-
-    frame.src = `https://www.youtube-nocookie.com/embed/${videoId}`;
+    frame.src =
+      `https://www.youtube-nocookie.com/embed/${videoId}`;
     frame.title = `${category} video ${index + 1}`;
     frame.loading = "lazy";
-
     frame.allow =
       "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
-
     frame.referrerPolicy = "strict-origin-when-cross-origin";
     frame.allowFullscreen = true;
 
     const number = document.createElement("span");
     number.className = "video-number";
-
     number.textContent =
       `${String(index + 1).padStart(2, "0")} / ` +
       `${String(videoProjects[category].length).padStart(2, "0")}`;
 
     card.appendChild(frame);
     card.appendChild(number);
-
     container.appendChild(card);
   });
 }
 
+loadDesigns();
 loadVideos("video", "videoGallery");
 loadVideos("political", "politicalGallery");
 loadVideos("youtube", "youtubeGallery");
 
-/* CATEGORY SLIDER */
-
+// CATEGORY SLIDER
 const slides = [...document.querySelectorAll(".category-slide")];
 const tabs = [...document.querySelectorAll(".tab")];
 
 let currentSlide = 0;
 
 function showSlide(index) {
-
   if (!slides.length) return;
 
   currentSlide = (index + slides.length) % slides.length;
@@ -104,16 +135,8 @@ function showSlide(index) {
       `${String(slides.length).padStart(2, "0")}`;
   }
 
-  if (slides[currentSlide]) {
-    history.replaceState(
-      null,
-      "",
-      "#" + slides[currentSlide].id
-    );
-  }
+  history.replaceState(null, "", "#" + slides[currentSlide].id);
 }
-
-/* PREVIOUS AND NEXT */
 
 document.getElementById("prevSlide")?.addEventListener("click", () => {
   showSlide(currentSlide - 1);
@@ -123,78 +146,38 @@ document.getElementById("nextSlide")?.addEventListener("click", () => {
   showSlide(currentSlide + 1);
 });
 
-/* CATEGORY TABS */
-
 tabs.forEach(tab => {
-
   tab.addEventListener("click", () => {
     showSlide(Number(tab.dataset.slide));
   });
-
 });
 
-/* KEYBOARD NAVIGATION */
-
+// KEYBOARD NAVIGATION
 document.addEventListener("keydown", event => {
+  if (["INPUT", "TEXTAREA"].includes(document.activeElement?.tagName)) return;
 
-  const tag = document.activeElement?.tagName;
-
-  if (tag === "INPUT" || tag === "TEXTAREA") return;
-
-  if (event.key === "ArrowRight") {
-    showSlide(currentSlide + 1);
-  }
-
-  if (event.key === "ArrowLeft") {
-    showSlide(currentSlide - 1);
-  }
-
+  if (event.key === "ArrowRight") showSlide(currentSlide + 1);
+  if (event.key === "ArrowLeft") showSlide(currentSlide - 1);
 });
 
-/* OPEN CATEGORY FROM URL */
+// OPEN CATEGORY FROM URL
+const initialCategory = location.hash.slice(1);
+const initialIndex = slides.findIndex(s => s.id === initialCategory);
+showSlide(initialIndex >= 0 ? initialIndex : 0);
 
-if (slides.length) {
-
-  const initialCategory = window.location.hash.replace("#", "");
-
-  const initialIndex = slides.findIndex(
-    slide => slide.id === initialCategory
-  );
-
-  showSlide(initialIndex >= 0 ? initialIndex : 0);
-}
-
-/* MOBILE NAVIGATION */
-
+// MOBILE MENU
 const menuToggle = document.getElementById("menuToggle");
 const navLinks = document.querySelector(".nav-links");
 
 menuToggle?.addEventListener("click", () => {
-
-  const isOpen = navLinks.classList.toggle("open");
-
-  menuToggle.textContent = isOpen ? "×" : "☰";
-  menuToggle.setAttribute("aria-expanded", String(isOpen));
-
+  navLinks?.classList.toggle("open");
 });
 
 navLinks?.querySelectorAll("a").forEach(link => {
-
-  link.addEventListener("click", () => {
-
-    navLinks.classList.remove("open");
-
-    if (menuToggle) {
-      menuToggle.textContent = "☰";
-      menuToggle.setAttribute("aria-expanded", "false");
-    }
-
-  });
-
+  link.addEventListener("click", () => navLinks.classList.remove("open"));
 });
 
-/* CURRENT YEAR */
-
-document.querySelectorAll("#year").forEach(element => {
-  element.textContent = new Date().getFullYear();
+// FOOTER YEAR
+document.querySelectorAll("#year").forEach(el => {
+  el.textContent = new Date().getFullYear();
 });
