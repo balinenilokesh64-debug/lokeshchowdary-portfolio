@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Selected Works | Lokesh Balineni</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="works-page">
+  <header class="header">
+    <a class="logo" href="index.html">LB<span>.</span></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a class="active" href="works.html">Works</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <span class="works-status">SELECTED PROJECTS — 2026</span>
+  </header>
+
+  <main>
+    <section class="works-intro">
+      <p class="section-label">PORTFOLIO / SELECTED PROJECTS</p>
+      <h1>My <span>Works.</span></h1>
+      <p>Three creative worlds. One visual language.</p>
+    </section>
+
+    <div class="slide-controls">
+      <span id="slideCounter">01 / 03</span>
+      <div class="slide-arrows">
+        <button id="prevSlide" aria-label="Previous category">←</button>
+        <button id="nextSlide" aria-label="Next category">→</button>
+      </div>
+    </div>
+
+    <div class="category-tabs">
+      <button class="tab active" data-slide="0">01 — DESIGN</button>
+      <button class="tab" data-slide="1">02 — POLITICAL</button>
+      <button class="tab" data-slide="2">03 — YOUTUBE</button>
+    </div>
+
+    <div class="category-slider" id="categorySlider">
+      <section class="category-slide" id="design">
+        <div class="category-title">
+          <div>
+            <p>01 / CREATIVE DESIGN</p>
+            <h2>Design <span>Works.</span></h2>
+          </div>
+          <span class="category-count">GRAPHIC DESIGN</span>
+        </div>
+        <div class="gallery" id="designGallery"></div>
+      </section>
+
+      <section class="category-slide" id="political">
+        <div class="category-title">
+          <div>
+            <p>02 / CAMPAIGN & PROMOTIONAL</p>
+            <h2>Political <span>Works.</span></h2>
+          </div>
+          <span class="category-count">CAMPAIGN VISUALS</span>
+        </div>
+        <div class="gallery" id="politicalGallery"></div>
+      </section>
+
+      <section class="category-slide" id="youtube">
+        <div class="category-title">
+          <div>
+            <p>03 / DIGITAL CONTENT</p>
+            <h2>YouTube <span>Works.</span></h2>
+          </div>
+          <span class="category-count">THUMBNAILS & CONTENT</span>
+        </div>
+        <div class="gallery" id="youtubeGallery"></div>
+      </section>
+    </div>
+
+    <div class="bottom-navigation">
+      <span>USE ← → KEYS TO NAVIGATE</span>
+      <a href="index.html">BACK TO HOME ↗</a>
+    </div>
+  </main>
+
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose">×</button>
+    <button class="lightbox-prev" id="lightboxPrev">←</button>
+    <img id="lightboxImage" src="" alt="Portfolio preview">
+    <button class="lightbox-next" id="lightboxNext">→</button>
+    <span id="lightboxCounter"></span>
+  </div>
+
+  <footer>
+    <span>© <span id="year"></span> LOKESH BALINENI</span>
+    <span>ALL RIGHTS RESERVED.</span>
+    <a href="index.html">HOME ↗</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
