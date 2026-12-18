@@ -1,55 +1,164 @@
 
-<div class="category-tabs">
-  <button class="tab active" data-slide="0">01 — DESIGN</button>
-  <button class="tab" data-slide="1">02 — VIDEO</button>
-  <button class="tab" data-slide="2">03 — POLITICAL</button>
-  <button class="tab" data-slide="3">04 — YOUTUBE</button>
-</div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lokesh Balineni - Video Editor and Graphic Designer Portfolio">
+  <title>Lokesh Balineni | Creative Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-<div class="category-slider" id="categorySlider">
+<header class="header">
+  <a class="logo" href="index.html">LB<span>.</span></a>
 
-  <section class="category-slide active" id="design">
-    <div class="category-title">
-      <div>
-        <p>01 / GRAPHIC DESIGN</p>
-        <h2>Design <span>Works.</span></h2>
-      </div>
-      <span class="category-count">12 PROJECTS</span>
+  <nav class="nav-links">
+    <a href="index.html" class="active">Home</a>
+    <a href="works.html">Works</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <a href="works.html" class="header-button">Explore Works ↗</a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="hero-top">
+      <span>INDEPENDENT CREATIVE PROFESSIONAL</span>
+      <span>ANDHRA PRADESH, INDIA</span>
     </div>
-    <div class="design-grid" id="designGallery"></div>
+
+    <div class="hero-content">
+      <p class="eyebrow">VIDEO EDITOR · GRAPHIC DESIGNER</p>
+
+      <h1>Ideas into<br><span>Impact.</span></h1>
+
+      <p class="hero-description">
+        Creating powerful visual stories through video editing,
+        graphic design and creative storytelling.
+      </p>
+
+      <div class="hero-actions">
+        <a href="works.html" class="primary-btn">Explore My Works ↗</a>
+        <a href="#about" class="text-link">DISCOVER MORE ↓</a>
+      </div>
+    </div>
+
+    <div class="hero-bottom">
+      <span>CREATIVE THINKING. VISUAL STORYTELLING.</span>
+      <span>SCROLL TO EXPLORE ↓</span>
+    </div>
   </section>
 
-  <section class="category-slide" id="video">
-    <div class="category-title">
-      <div>
-        <p>02 / VIDEO EDITING</p>
-        <h2>Video <span>Works.</span></h2>
+  <section class="about-section" id="about">
+    <p class="section-label">01 / ABOUT ME</p>
+
+    <div class="about-grid">
+      <h2>Making every<br>frame <span>matter.</span></h2>
+
+      <div class="about-description">
+        <p>
+          I'm Lokesh Balineni, a Video Editor and Graphic Designer
+          focused on creating engaging visual experiences.
+          From cinematic edits to digital campaigns, I turn
+          creative ideas into meaningful visuals.
+        </p>
+
+        <a href="works.html" class="text-link">VIEW MY PROJECTS ↗</a>
       </div>
-      <span class="category-count">05 PROJECTS</span>
     </div>
-    <div class="video-grid" id="videoGallery"></div>
   </section>
 
-  <section class="category-slide" id="political">
-    <div class="category-title">
+  <section class="home-works">
+    <div class="section-heading">
       <div>
-        <p>03 / POLITICAL CAMPAIGNS</p>
-        <h2>Political <span>Works.</span></h2>
+        <p class="section-label">02 / SELECTED WORK</p>
+        <h2>Explore my <span>creations.</span></h2>
       </div>
-      <span class="category-count">09 PROJECTS</span>
+      <a href="works.html" class="text-link">ALL WORKS ↗</a>
     </div>
-    <div class="video-grid" id="politicalGallery"></div>
+
+    <div class="category-preview">
+
+      <a href="works.html#design" class="category-card">
+        <span class="category-number">01 / DESIGN</span>
+        <div class="category-card-bottom">
+          <h3>Design Works</h3>
+          <p>GRAPHIC DESIGN · POSTERS · VISUALS</p>
+          <b>EXPLORE ↗</b>
+        </div>
+      </a>
+
+      <a href="works.html#video" class="category-card">
+        <span class="category-number">02 / VIDEO</span>
+        <div class="category-card-bottom">
+          <h3>Video Works</h3>
+          <p>VIDEO EDITING · STORYTELLING</p>
+          <b>EXPLORE ↗</b>
+        </div>
+      </a>
+
+      <a href="works.html#political" class="category-card">
+        <span class="category-number">03 / POLITICAL</span>
+        <div class="category-card-bottom">
+          <h3>Political Works</h3>
+          <p>CAMPAIGNS · PROMOTIONAL VIDEOS</p>
+          <b>EXPLORE ↗</b>
+        </div>
+      </a>
+
+      <a href="works.html#youtube" class="category-card">
+        <span class="category-number">04 / YOUTUBE</span>
+        <div class="category-card-bottom">
+          <h3>YouTube Works</h3>
+          <p>YOUTUBE · DIGITAL CONTENT</p>
+          <b>EXPLORE ↗</b>
+        </div>
+      </a>
+
+    </div>
   </section>
 
-  <section class="category-slide" id="youtube">
-    <div class="category-title">
-      <div>
-        <p>04 / DIGITAL CONTENT</p>
-        <h2>YouTube <span>Works.</span></h2>
-      </div>
-      <span class="category-count">04 PROJECTS</span>
+  <section class="skills-section">
+    <p class="section-label">03 / MY EXPERTISE</p>
+    <h2>Creative skills.<br><span>Visual execution.</span></h2>
+
+    <div class="skills-grid">
+      <div class="skill-item"><span>01</span> Video Editing</div>
+      <div class="skill-item"><span>02</span> Motion Graphics</div>
+      <div class="skill-item"><span>03</span> Graphic Design</div>
+      <div class="skill-item"><span>04</span> Social Media Content</div>
+      <div class="skill-item"><span>05</span> YouTube Editing</div>
+      <div class="skill-item"><span>06</span> Creative Storytelling</div>
     </div>
-    <div class="video-grid" id="youtubeGallery"></div>
   </section>
 
-</div>
+  <section class="contact-section" id="contact">
+    <p class="section-label">04 / LET'S CONNECT</p>
+    <h2>Have a project?<br><span>Let's create.</span></h2>
+
+    <a class="primary-btn" href="mailto:lokeshbalineni111@gmail.com">
+      Get In Touch ↗
+    </a>
+
+    <p class="contact-email">lokeshbalineni111@gmail.com</p>
+  </section>
+
+</main>
+
+<footer>
+  <span>© <span id="year"></span> LOKESH BALINENI</span>
+  <span>DESIGNED WITH CREATIVE INTENT.</span>
+  <a href="#">BACK TO TOP ↑</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
